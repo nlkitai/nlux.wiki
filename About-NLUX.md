@@ -1,4 +1,4 @@
-# NLUX
+# About NLUX
 
 NLUX (for Natural Language User Experience) is an open-source JavaScript library that enables developers to build conversational AI interfaces. 
 It provides UI components to create chatbots and integrate natural language interactions, along with backend 
